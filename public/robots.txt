@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# This prism made by Atharv with google ai studio https://x.com/athrix_codes/ - portfolio - https://athrix.me

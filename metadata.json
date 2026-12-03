@@ -1,0 +1,6 @@
+{
+  "name": "v-prism recreate by athrix",
+  "description": "Interactive 3D glass prism light dispersion simulation with Three.js",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+# Prism - 3D Interactive Light Dispersion
+This prism made by Atharv with google ai studio https://x.com/athrix_codes/ - portfolio - https://athrix.me
+
+## Creator
+- Name: Atharv
+- X / Twitter: https://x.com/athrix_codes/
+- Portfolio: https://athrix.me
+- Built with: Google AI Studio
